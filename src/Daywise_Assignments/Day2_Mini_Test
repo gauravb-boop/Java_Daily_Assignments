@@ -1,0 +1,33 @@
+1. Write declaration + initialization for an employee salary of 55000.75.
+--> float sal = 55000.75f
+
+2. Which variable type is shared across all objects of a class?
+--> static variable (global)
+
+3. What is 25 % 4?
+--> 1
+
+4. What is the output of int x=10; int y=++x;?
+--> y = 11
+
+5. Write a condition for age between 18 and 60 inclusive.
+--> boolean output = age >= 18 && age <= 60;
+
+6. Write a condition for a user who is either Admin OR Manager.
+--> boolean output = user == "Admin" || user == "Manager";
+
+7. Write a ternary expression that returns "Pass" when mark >= 40 else "Fail".
+--> System.out.println(mark >= 40 ? "Pass" : "Fail");
+
+8. Write a Java expression checking statusCode == 200 AND time < 2000.
+--> boolean out = statuscode == 200 && time < 2000;
+
+9. What is the difference between 10/3 and 10.0/3?
+--> 10/3 will give output in int data type = 3, whereas 10.0/3 wil give output in float or double data type = 3.33.
+
+10. Create a program to check whether a cart amount qualifies for free delivery at 999 or more.
+--> int amount = 1000;
+    if (amount >= 999){
+         System.out.println("Free Delivery");
+    }else
+        System.out.println("Delivery Charges");
